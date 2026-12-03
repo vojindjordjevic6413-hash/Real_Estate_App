@@ -1,3 +1,5 @@
 <resources>
     <string name="app_name">Real_Estate_App</string>
+    <string name="title">Perfect Choice\nFor Your Future</string>
+    <string name="lorem">Lorem ipsum dolor sit amet, consectetur\nadipiscing elit, sed do eiusmod tempor.</string>
 </resources>
