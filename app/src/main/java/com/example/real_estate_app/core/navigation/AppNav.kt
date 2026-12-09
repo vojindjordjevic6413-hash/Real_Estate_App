@@ -66,9 +66,6 @@ fun AppNav() {
                     })
                 }
                 composable(Screen.Home.route) { MainScreen() }
-                composable(Screen.Explorer.route) { /* TODO: ExplorerScreen() */ }
-                composable(Screen.Bookmark.route) { /* TODO: BookmarkScreen() */ }
-                composable(Screen.Profile.route) { /* TODO: ProfileScreen() */ }
             }
 
             if (showBottomBar) {
